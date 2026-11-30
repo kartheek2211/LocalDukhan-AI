@@ -1,7 +1,7 @@
 services:
   smart-shop-friend:
     build: .
-    container_name: smart-shop-friend
+    container_name: LocalDukhan-AI
     ports:
       - "3000:3000"
     restart: unless-stopped
